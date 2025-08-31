@@ -10,6 +10,11 @@
 
 # Output of the go coverage tool, specifically when used with LiteIDE
 *.out
+*.cov
+
+# Go coverage reports
+coverage.html
+coverage.txt
 
 # Dependency directories (remove the comment below to include it)
 # vendor/
@@ -21,5 +26,33 @@ go.work.sum
 # Environment variables file
 .env
 
-# Build artifact
+# Claude Code settings
+.claude/settings.local.json
+
+# Build artifacts
 jb_best_play
+/jb_best_play
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Debug files
+debug
+__debug_bin*
